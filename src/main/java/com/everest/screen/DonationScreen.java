@@ -8,9 +8,7 @@ import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.text.OrderedText;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
-import net.minecraft.util.Util;
 
-import java.net.URI;
 import java.util.List;
 
 public class DonationScreen extends Screen {

@@ -8,10 +8,11 @@
 		"eeverest"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://thatoneaiguy.github.io/",
+		"sources": "https://github.com/thatoneaiguy/dono-1.20.1",
+		"discord": "https://discord.gg/DGTDSNfZWC"
 	},
-	"license": "CC0-1.0",
+	"license": "CC-BY 4.0",
 	"icon": "assets/donation/icon.png",
 	"environment": "*",
 	"entrypoints": {

@@ -40,7 +40,7 @@ public class TitleScreenMixin {
                                 20, 20,
                                 0, 0, 20,
                                 new Identifier("donation", "textures/gui/donation.png"),
-                                32, 32,
+                                32, 64,
                                 (button) -> MinecraftClient.getInstance().setScreen(new DonationScreen()),
                                 Text.translatable("donation.button.tooltip")
                         )
